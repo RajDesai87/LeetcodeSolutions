@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0973-k-closest-points-to-origin](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/1046-last-stone-weight) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Hash Table
 |  |
 | ------- |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0143-reorder-list) |
 | [0295-find-median-from-data-stream](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0295-find-median-from-data-stream) |
 | [0844-backspace-string-compare](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0844-backspace-string-compare) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Simulation
 |  |
 | ------- |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0973-k-closest-points-to-origin](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0973-k-closest-points-to-origin) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0973-k-closest-points-to-origin](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/1046-last-stone-weight) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quickselect
 |  |
 | ------- |
@@ -197,8 +201,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/0067-add-binary) |
+## Prefix Sum
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RajDesai87/LeetcodeSolutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
